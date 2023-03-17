@@ -1,5 +1,5 @@
 
-[系統神學-古德恩](https://play.google.com/books/reader?id=F92iDwAAQBAJ&pg=GBS.PT17&hl=en_US)
+[系統神學](https://github.com/danieltwlin/theology/wiki/%E7%B3%BB%E7%B5%B1%E7%A5%9E%E5%AD%B8-%E5%8F%A4%E5%BE%B7%E6%81%A9)
 
 [預定論.自由意志](https://github.com/danieltwlin/theology/wiki/%E9%A0%90%E5%AE%9A%E8%AB%96.%E8%87%AA%E7%94%B1%E6%84%8F%E5%BF%97)
 
