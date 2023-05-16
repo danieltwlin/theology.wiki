@@ -2,6 +2,8 @@
 * [認識基督徒教會觀](https://github.com/danieltwlin/theology/wiki/%E8%AA%8D%E8%AD%98%E5%9F%BA%E7%9D%A3%E5%BE%92%E6%95%99%E6%9C%83%E8%A7%80)
 
 
+### 其他主題
+
 [系統神學](https://github.com/danieltwlin/theology/wiki/%E7%B3%BB%E7%B5%B1%E7%A5%9E%E5%AD%B8-%E5%8F%A4%E5%BE%B7%E6%81%A9)
 
 [預定論.自由意志](https://github.com/danieltwlin/theology/wiki/%E9%A0%90%E5%AE%9A%E8%AB%96.%E8%87%AA%E7%94%B1%E6%84%8F%E5%BF%97)
