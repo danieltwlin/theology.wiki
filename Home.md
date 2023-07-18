@@ -6,6 +6,8 @@
 
 >  [◎聖經背景：舊約](https://github.com/danieltwlin/theology/wiki/%E2%97%8E%E8%81%96%E7%B6%93%E8%83%8C%E6%99%AF%EF%BC%9A%E8%88%8A%E7%B4%84) 
 
+>  [◎聖經背景：新約](https://github.com/danieltwlin/theology/wiki/%E2%97%8E%E8%81%96%E7%B6%93%E8%83%8C%E6%99%AF%EF%BC%9A%E8%88%8A%E7%B4%84) 
+
 ### 其他主題
 
 [系統神學](https://github.com/danieltwlin/theology/wiki/%E7%B3%BB%E7%B5%B1%E7%A5%9E%E5%AD%B8-%E5%8F%A4%E5%BE%B7%E6%81%A9)
