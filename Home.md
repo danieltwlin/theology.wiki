@@ -6,6 +6,8 @@
 
 >  [◎歷史發展：講道](https://github.com/danieltwlin/theology/wiki/%E2%97%8E%E6%AD%B7%E5%8F%B2%E7%99%BC%E5%B1%95%EF%BC%9A%E8%AC%9B%E9%81%93)
 
+>  [◎教會傳統：禮儀傳統, 自由傳統]()
+
 ### [認識基督徒教會觀](https://github.com/danieltwlin/theology/wiki/%E8%AA%8D%E8%AD%98%E5%9F%BA%E7%9D%A3%E5%BE%92%E6%95%99%E6%9C%83%E8%A7%80)
 
 >  [◎聖經背景：舊約](https://github.com/danieltwlin/theology/wiki/%E2%97%8E%E8%81%96%E7%B6%93%E8%83%8C%E6%99%AF%EF%BC%9A%E8%88%8A%E7%B4%84) 
